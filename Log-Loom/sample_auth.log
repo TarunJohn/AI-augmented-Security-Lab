@@ -1,0 +1,5 @@
+Apr  6 08:14:02 server sshd[12345]: Accepted publickey for root from 192.168.1.50 port 54321 ssh2: RSA SHA256:abcd...
+Apr  6 08:16:01 server sshd[12400]: Failed password for invalid user admin from 203.0.113.45 port 39482 ssh2
+Apr  6 08:16:03 server sshd[12402]: Failed password for invalid user admin from 203.0.113.45 port 39486 ssh2
+Apr  6 08:16:05 server sshd[12404]: Failed password for root from 203.0.113.45 port 39490 ssh2
+Apr  6 08:17:10 server sudo:  user1 : TTY=pts/0 ; PWD=/home/user1 ; USER=root ; COMMAND=/bin/cat /etc/shadow

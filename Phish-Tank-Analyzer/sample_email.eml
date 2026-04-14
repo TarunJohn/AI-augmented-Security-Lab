@@ -1,0 +1,18 @@
+Delivered-To: victim@company.local
+Received: by 10.1.1.5 with SMTP id xxxx; 
+        Mon, 06 Apr 2026 09:12:00 -0400 (EDT)
+From: "IT Support" <admin@c0mpany.local>
+To: employee@company.local
+Subject: URGENT: Action Required - Password Expiry
+Date: Mon, 06 Apr 2026 09:10:00 -0400
+Message-ID: <1234567890@c0mpany.local>
+
+Dear Employee,
+
+Your corporate password will expire in 1 hour. Immediate action is required to prevent account lockout.
+
+Please navigate to the following IT portal to retain your current password:
+http://bit.ly/3xYz1bV
+
+Thank you,
+Corporate IT Service Desk
