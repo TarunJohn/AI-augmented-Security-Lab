@@ -26,7 +26,7 @@ This portfolio was developed through the collaborative orchestration of three sp
 *   **`Hydra-Healer/`**: Autonomous Endpoint Detection and Response (EDR) agent tracking high-CPU processes.
 *   **`Test Guides/`**: A consolidated directory containing reproducible homelab execution instructions for each tool. 
 *   **`Portfolio_Master_Guide.md`**: Executive summary of the applications.
-*   **`Logical_Validation_Report.md`**: The Principal Architect’s deep-dive assessment of the codebase's logical health.
+*   **`Logical _Validation_Report.md`**: The Principal Architect’s deep-dive assessment of the codebase's logical health.
 
 ---
 
